@@ -5,3 +5,7 @@ https://www.figma.com/design/I79QEmUpcve0hPzQcwQZRT/Untitled?node-id=0-1&p=f&t=E
 TRELLO
 
 https://trello.com/b/9CijzIqi/nexo
+
+INSTAGRAM
+
+https://www.instagram.com/nexorh2026/
